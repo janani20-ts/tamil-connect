@@ -1,42 +1,130 @@
-
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: #f5f7fb;
-  color: #333;
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    color: #333;
 }
 
 header {
-  background: #075985;
-  color: white;
-  padding: 25px;
-  text-align: center;
+    background: #075985;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
 }
 
-.container {
-  padding: 20px;
-  text-align: center;
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
 }
 
-h2 {
-  color: #075985;
-  margin-bottom: 15px;
+nav {
+    background: #0c4a6e;
+    padding: 15px;
+    text-align: center;
 }
 
-p {
-  margin-bottom: 20px;
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
 }
 
-button {
-  background: #0284c7;
-  color: white;
-  border: none;
-  padding: 12px 25px;
-  border-radius: 8px;
-  font-size: 16px;
+.welcome {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.welcome h2 {
+    color: #075985;
+    margin-bottom: 15px;
+}
+
+#services {
+    padding: 25px 20px;
+    text-align: center;
+}
+
+#services h2 {
+    color: #075985;
+    margin-bottom: 20px;
+}
+
+#search {
+    width: 90%;
+    max-width: 450px;
+    padding: 13px;
+    margin-bottom: 25px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.service-card {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    background: #e0f2fe;
+}
+
+.service-card h3 {
+    color: #075985;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    line-height: 1.6;
+}
+
+.contact {
+    background: #e0f2fe;
+    text-align: center;
+    padding: 35px 15px;
+    margin-top: 30px;
+}
+
+.contact h2 {
+    color: #075985;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+footer {
+    background: #075985;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 14px;
+    }
 }
