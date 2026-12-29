@@ -19,5 +19,7 @@ function applyService(serviceName) {
 }
 
 function applyService(serviceName) {
+    alert("Welcome to Tamil Connect!");
+    
     alert("You selected: " + serviceName);
 }
