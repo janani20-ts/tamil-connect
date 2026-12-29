@@ -6,32 +6,78 @@
     <title>Tamil Connect</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Welcome to Tamil Connect</h1>
+<header>
+    <h1>Tamil Connect</h1>
     <p>உங்கள் டிஜிட்டல் சேவை மையம்</p>
+</header>
 
-<div>
-    <h3>ஆதார் சேவைகள்</h3>
-    <p>ஆதார் தொடர்பான சேவைகள்</p>
-</div>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-<div>
-    <h3>பான் கார்டு</h3>
-    <p>பான் கார்டு விண்ணப்ப சேவை</p>
-</div>
+<section id="home" class="welcome">
+    <h2>Welcome to Tamil Connect!</h2>
+    <p>அனைத்து ஆன்லைன் சேவைகளும் ஒரே இடத்தில்.</p>
+</section>
 
-<div>
-    <h3>சான்றிதழ்கள்</h3>
-    <p>வருமானம் மற்றும் சமூகச் சான்றிதழ்</p>
-</div>
+<section id="services">
+    <h2>Our Services</h2>
 
-<div>
-    <h3>Resume தயாரித்தல்</h3>
-    <p>வேலைக்கான Resume தயாரிக்கலாம்</p>
-</div>
+    <input type="text" id="search"
+    placeholder="Search your service..."
+    onkeyup="searchServices()">
 
+    <div class="service-container">
 
+        <div class="service-card">
+            <h3>Aadhaar Services</h3>
+            <p>ஆதார் தொடர்பான சேவைகள்</p>
+        </div>
+
+        <div class="service-card">
+            <h3>PAN Card</h3>
+            <p>பான் கார்டு விண்ணப்ப சேவை</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Certificates</h3>
+            <p>வருமானம் மற்றும் சமூகச் சான்றிதழ்</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Resume Creation</h3>
+            <p>வேலைக்கான Resume தயாரித்தல்</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Online Applications</h3>
+            <p>ஆன்லைன் விண்ணப்ப சேவைகள்</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Typing Services</h3>
+            <p>தமிழ் மற்றும் ஆங்கில Typing</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Tamil Connect Digital Service Centre</p>
+    <p>உங்கள் தேவைகளுக்கு எங்களை தொடர்பு கொள்ளுங்கள்.</p>
+</section>
+
+<footer>
+    <p>© 2026 Tamil Connect. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
