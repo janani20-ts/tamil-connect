@@ -17,3 +17,7 @@ function searchServices() {
 function applyService(serviceName) {
     alert("You selected: " + serviceName);
 }
+
+function applyService(serviceName) {
+    alert("You selected: " + serviceName);
+}
